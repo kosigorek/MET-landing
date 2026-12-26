@@ -1,72 +1,54 @@
 # The MET Landing Page
 
-A responsive landing page for The Metropolitan Museum of Art in New York. It helps visitors plan a trip: check the opening hours of both museum locations, see featured exhibitions, explore online resources and find contact details.
+A responsive landing page for The Metropolitan Museum of Art in New York, created to present the museum's opening hours, exhibitions, online resources and contact details.
+
+## Project Description
+
+The MET Landing Page is a single-page website that helps visitors plan a trip to the museum. It includes the opening hours of The Met Fifth Avenue and The Met Cloisters, featured exhibitions, online resources, and a contact section with phone numbers, addresses and a form. The layout follows a Figma design and adapts to mobile, tablet and desktop screens.
 
 This is a non-commercial portfolio project and is not affiliated with the museum.
 
-## Live Preview
+## Technical Requirements
 
-[View the live demo](https://kosigorek.github.io/MET-landing/)
+To run this project, you will need:
 
-## Design Reference
+- **[Node.js](https://nodejs.org/)** (version 20.x or newer): runs the development server and build tools.
+- **npm** (included with Node.js): installs the project dependencies.
+- **[Git](https://git-scm.com/)**: clones the repository.
 
-[THE MET design in Figma](https://www.figma.com/design/lSR1m42L9YwzQwzzxKwHpw/THE-MET?node-id=8590-627)
+## Installation and Setup
 
-## Features
+To install the project and run it locally, follow these steps:
 
-- Responsive layout for mobile, tablet (from 744px) and desktop (from 1024px)
-- Full-screen navigation menu built with pure CSS (`:target`), without JavaScript
-- Smooth scrolling to page sections
-- Phone numbers that appear when hovering over the phone icon on desktop
-- Clickable phone numbers and addresses that open in Google Maps
-- Contact form with built-in browser validation (demo only: messages are not sent)
-- Hover effects on links, buttons, icons and images
-
-## Technologies Used
-
-- **HTML5**: semantic markup
-- **SCSS (Sass)**: variables, mixins and a separate file for each block
-- **CSS Grid and Flexbox**: page layout
-- **BEM**: class naming
-- **Parcel**: development server and production build
-- **Google Fonts**: Cinzel and Roboto
-
-## Getting Started
-
-### Prerequisites
-
-- [Git](https://git-scm.com/)
-- [Node.js](https://nodejs.org/) 20 or later (includes npm)
-
-### Installation
-
-1. Clone the repository:
+1. **Clone the repository:**
 
    ```bash
    git clone https://github.com/kosigorek/MET-landing.git
    ```
 
-2. Go to the project folder:
+2. **Navigate to the project directory:**
 
    ```bash
    cd MET-landing
    ```
 
-3. Install the dependencies:
+3. **Install dependencies:**
 
    ```bash
    npm install
    ```
 
-4. Start the development server:
+4. **Start the local development server:**
 
    ```bash
    npm start
    ```
 
-5. Open [http://localhost:8080](http://localhost:8080) in your browser.
+## Usage
 
-### Production Build
+After starting the project, open [http://localhost:8080](http://localhost:8080) in your browser. When you change files in the `src` folder, the page updates automatically.
+
+To create a production build, run:
 
 ```bash
 npm run build
@@ -74,19 +56,44 @@ npm run build
 
 The compiled files are saved to the `dist` folder.
 
-## Project Structure
+## Features
 
-```text
-src/
-├── images/        # Photos, logos and icons
-├── scripts/       # JavaScript entry file
-├── styles/
-│   ├── blocks/    # Styles for each page block
-│   ├── utils/     # Variables and mixins
-│   └── style.scss # Main stylesheet
-└── index.html
-```
+- **Responsive Design:** separate layouts for mobile, tablet (from 744px) and desktop (from 1024px).
+- **Full-Screen Menu:** opens and closes with pure CSS (`:target`), without JavaScript.
+- **Smooth Navigation:** menu links scroll smoothly to the page sections.
+- **Quick Contacts:** phone numbers are clickable, and addresses open in Google Maps.
+- **Contact Form:** uses built-in browser validation. This is a demo form, so messages are not sent.
+- **Interactive Elements:** hover effects on links, buttons, icons and images.
+- **Accessibility:** semantic HTML, text alternatives for images and labels for icon links.
 
-## Author
+## Example
 
-Ihor Kosiuk: [GitHub](https://github.com/kosigorek)
+- **Live demo:** [DEMO LINK](https://kosigorek.github.io/MET-landing/)
+- **Design reference:** [THE MET in Figma](https://www.figma.com/design/lSR1m42L9YwzQwzzxKwHpw/THE-MET?node-id=8590-627)
+
+## Technologies Used
+
+This project was built using the following technologies:
+
+- **HTML5:** semantic page structure.
+- **CSS3:** layout with Grid and Flexbox, media queries, transitions.
+- **Sass (SCSS):** variables, mixins and a separate file for each block.
+- **BEM:** class naming methodology.
+- **Google Fonts:** Cinzel and Roboto.
+- **Parcel:** development server and production build.
+- **npm:** dependency and script management.
+- **Git and GitHub:** version control and repository hosting.
+- **GitHub Pages:** hosting for the live demo.
+
+## Contribution Guidelines
+
+If you wish to contribute to this project, please follow these steps:
+
+1. **Fork the repository:** create your own copy of the project on GitHub.
+2. **Clone your fork:** download your copy to your local machine.
+3. **Create a branch:** develop your feature or fix on a separate branch.
+4. **Submit a pull request:** propose your changes to be merged into the main project.
+
+## License
+
+This project is licensed under the GNU General Public License v3.0. See the [LICENSE](LICENSE) file for details.
